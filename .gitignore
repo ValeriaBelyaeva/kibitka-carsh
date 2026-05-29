@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+frontend/dist/
+
+# .NET
+**/bin/
+**/obj/
+
+# Env
+.env
+.env.*
+
+# Logs
+*.log
+
+# IDE
+.idea/

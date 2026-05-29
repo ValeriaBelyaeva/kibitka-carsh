@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/Kibitka.Crm.Api/Kibitka.Crm.Api.csproj" />
+    <Project Path="backend/Kibitka.Crm.Application/Kibitka.Crm.Application.csproj" />
+    <Project Path="backend/Kibitka.Crm.Domain/Kibitka.Crm.Domain.csproj" />
+    <Project Path="backend/Kibitka.Crm.Infrastructure/Kibitka.Crm.Infrastructure.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,49 @@
+@Kibitka.Crm.Api_HostAddress = http://localhost:8080
+@DemoUserId = 7d6aa64c-38c4-4d74-8a46-4fa45510dce7
+@DemoCarId = d95dd3fb-5c4b-467e-a7fb-a5f26f6d6aa3
+
+### Root
+GET {{Kibitka.Crm.Api_HostAddress}}/
+Accept: application/json
+
+### Demo login
+POST {{Kibitka.Crm.Api_HostAddress}}/api/public/auth/demo-login
+Accept: application/json
+
+### Cars
+GET {{Kibitka.Crm.Api_HostAddress}}/api/public/cars?includeUnavailable=true
+Accept: application/json
+
+### Active booking
+GET {{Kibitka.Crm.Api_HostAddress}}/api/public/bookings/active/{{DemoUserId}}
+Accept: application/json
+
+### Create booking
+POST {{Kibitka.Crm.Api_HostAddress}}/api/public/bookings
+Content-Type: application/json
+
+{
+  "userId": "{{DemoUserId}}",
+  "carId": "{{DemoCarId}}"
+}
+
+### Start rental
+POST {{Kibitka.Crm.Api_HostAddress}}/api/public/rentals/start
+Content-Type: application/json
+
+{
+  "userId": "{{DemoUserId}}",
+  "carId": "{{DemoCarId}}"
+}
+
+### CRM driver profiles
+GET {{Kibitka.Crm.Api_HostAddress}}/api/crm/driver-profiles
+Accept: application/json
+
+### CRM bookings
+GET {{Kibitka.Crm.Api_HostAddress}}/api/crm/bookings
+Accept: application/json
+
+### CRM payments
+GET {{Kibitka.Crm.Api_HostAddress}}/api/crm/payments
+Accept: application/json
